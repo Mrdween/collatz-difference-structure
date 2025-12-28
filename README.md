@@ -15,9 +15,9 @@ Research on exact self-similarity patterns in the Collatz difference function
 - `figures/` – Visualizations of self-similarity patterns
 
 ## Links
-- **MathOverflow discussion:** [link to your question]
+- **MathOverflow discussion:** [https://mathoverflow.net/questions/506429/can-the-self-similarity-of-the-collatz-difference-function-dn-tn-n-lea]
 - **arXiv preprint:** [link when available]
-- **Author:** [Your Name/Profile]
+- **Author:** [Mrdween]
 
 ## License
 MIT License - see LICENSE file. 
